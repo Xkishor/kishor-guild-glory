@@ -110,7 +110,7 @@ class Config:
 
     BRAND = "Kishor Guild Glory"
     PASSWORD_PREFIX = "KISHOR "
-    NICK_PREFIX = "Kiຮh๏r.모"
+    NICK_PREFIX = "ᴋɪsʜᴏʀ"
 
 
 REGIONAL_IPS = {
@@ -567,10 +567,10 @@ SUPERSCRIPT_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
 def normalize_name_prefix(prefix: Optional[str]) -> str:
     cleaned = str(prefix or "").replace(" ", "").strip()[:8]
-    return cleaned if cleaned else "Kiຮh๏r.모"
+    return cleaned if cleaned else "ᴋɪsʜᴏʀ"
 
 
-def generate_random_name(prefix: str = "Kiຮh๏r.모") -> str:
+def generate_random_name(prefix: str = "ᴋɪsʜᴏʀ") -> str:
     base = normalize_name_prefix(prefix)
     suffix = "".join(random.choices(SUPERSCRIPT_DIGITS, k=max(1, min(5, 12 - len(base)))))
     return f"{base}{suffix}"
@@ -1317,7 +1317,7 @@ class AccountGenerator:
     def create_one(
         cls,
         region: str = "BD",
-        prefix: str = "Kiຮh๏r.모",
+        prefix: str = "ᴋɪsʜᴏʀ",
         session: Optional[requests.Session] = None,
         custom_password: Optional[str] = None,
         output_filename: Optional[str] = None,
@@ -1645,7 +1645,7 @@ class AccountGenerator:
         cls,
         count: int = 4,
         region: str = "BD",
-        prefix: str = "Kiຮh๏r.모",
+        prefix: str = "ᴋɪsʜᴏʀ",
         active_mode: bool = True,
         callback=None,
         bio: Optional[str] = None,
